@@ -12,7 +12,7 @@
 
 Não executados: validação administrativa do WFP, queda do motor, captura de tráfego de executáveis reais, DNS/DoH compartilhado, reinício, outras escalas DPI e credenciais reais Webshare. Consulte VALIDACAO-VM.md.
 
-GitHub: https://github.com/Lushen16/pka-proxy/pull/1 (rascunho).
+GitHub: https://github.com/Lushen16/LIT-fix/pull/1 (rascunho).
 Branch: feature/pka-launcher-v2. Commit inicial: 03bc363.
 
 Atualização V2.0.1.0: 13 verificações do updater e teste completo de troca/reinício aprovados; manifesto real assinado e executável validados; consulta real ao latest do GitHub aprovada (v1.2.0.0, anterior à versão instalada).
