@@ -1,16 +1,12 @@
 # LIT-fix
 
-## [DOWNLOAD](https://github.com/Lushen16/LIT-fix/releases/download/v2.0.18.0/Litfix-Setup-2.0.18.0.exe)
+O LIT-fix é uma ferramenta em C# para Windows. Permite configurar um proxy SOCKS5 para programas específicos, testar a conexão e conferir o endereço IP de saída.
 
-Última versão disponível: **2.0.18** — instalador Windows x64.
+**[Baixar instalador 2.0.18 para Windows x64](https://github.com/Lushen16/LIT-fix/releases/download/v2.0.18.0/Litfix-Setup-2.0.18.0.exe)** · [Consultar todas as versões](https://github.com/Lushen16/LIT-fix/releases)
 
-Ferramentas para diagnosticar e corrigir problemas no Windows, em aplicativos e na conexão. Projeto em evolução.
+O instalador acima corresponde à versão 2.0.18. A [versão de teste 2.0.26](https://github.com/Lushen16/LIT-fix/releases/tag/v2.0.26.0) foi disponibilizada como executável avulso.
 
-O LIT-fix nasceu como um launcher de proxy e está ampliando sua proposta para reunir diagnósticos e correções em um só aplicativo. O objetivo é ajudar a identificar a causa de um problema, explicar a ação sugerida e aplicar correções específicas. Não promete resolver qualquer erro automaticamente.
-
-## O que existe hoje
-
-A versão de teste atual inclui:
+## Recursos da versão de teste
 
 - Interface com Dashboard, Aplicativos e Teste.
 - Cadastro de executáveis e conexão por proxy SOCKS5, com modo global ou por aplicativo.
@@ -19,7 +15,7 @@ A versão de teste atual inclui:
 - Atualização automática com validação de assinatura nas versões 2.0.3 e posteriores, incluindo versões de teste publicadas.
 - Proteção das credenciais com DPAPI e assinatura RSA dos arquivos publicados.
 
-Os recursos gerais de correção do Windows e de outros aplicativos ainda serão desenvolvidos. A mudança de proposta não significa que eles já estejam disponíveis.
+As correções gerais do Windows e de outros aplicativos ainda estão em planejamento.
 
 ## Baixar e instalar
 
